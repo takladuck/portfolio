@@ -98,6 +98,70 @@ export const profile = {
 
   projects: [
     {
+      title: "simpletracker",
+      year: "2025",
+      summary:
+        "A fast, local-first Android tracker with home-screen widgets, AI voice logging and cloud backup.",
+      description:
+        "A production-ready, local-first Android app for tracking daily protein and calories — designed as a fast counter, not a complex meal logger.",
+      highlights: [
+        "Real-time Glance home-screen widgets",
+        "Multimodal AI voice and text logging via Cloudflare Workers",
+        "Google Drive cloud backups and Google Play monetization",
+      ],
+      stack: ["Kotlin", "Jetpack Compose", "Room", "MVVM", "Cloudflare Workers"],
+      links: {
+        closedSource: true,
+        live: "https://play.google.com/store/apps/details?id=com.simpletracker",
+      },
+      closedSource: true,
+      image: "/projects/simpletracker.png",
+      gallery: ["/projects/simpletracker.png"],
+      featured: true,
+      architecture:
+        "A local-first, low-latency mobile application optimized for single-tap macro and calorie logging. Implements Android Jetpack Architecture with offline-first Room database, reactive StateFlow updates, glanceable interactive home-screen widgets, and background sync to Cloudflare Workers.",
+      architectureSteps: [
+        {
+          step: "01",
+          title: "Quick Capture UI & Widget",
+          detail: "Glance-powered home screen widgets permit instant logging without launching the main application.",
+        },
+        {
+          step: "02",
+          title: "Multimodal Voice & Text Parsing",
+          detail: "Natural language inputs (e.g. 'had 2 boiled eggs and black coffee') are parsed by lightweight worker endpoints.",
+        },
+        {
+          step: "03",
+          title: "Local-First Room Storage",
+          detail: "SQLite/Room database guarantees instantaneous offline operation with zero network lag.",
+        },
+        {
+          step: "04",
+          title: "Cloud Sync & Backup",
+          detail: "Automated incremental backups to Google Drive and Cloudflare Workers with Play Store billing.",
+        },
+      ],
+      techStackDetails: [
+        {
+          tech: "Kotlin & Jetpack Compose",
+          role: "Modern declarative UI framework for high-frame-rate Android rendering and expressive components.",
+        },
+        {
+          tech: "Room Database",
+          role: "Robust local-first persistence layer with type-safe SQLite abstraction and reactive queries.",
+        },
+        {
+          tech: "Android Glance Widgets",
+          role: "Native AppWidget provider providing interactive glanceable home-screen controls.",
+        },
+        {
+          tech: "Cloudflare Workers",
+          role: "Serverless edge worker handling lightweight API verification and AI parsing.",
+        },
+      ],
+    },
+    {
       title: "Distributed AI Task Queue",
       year: "2026",
       summary:
@@ -218,67 +282,6 @@ export const profile = {
         {
           tech: "AWS Lambda",
           role: "Zero-maintenance serverless execution with near-instant spin-up and auto-scaling.",
-        },
-      ],
-    },
-    {
-      title: "simpletracker",
-      year: "2025",
-      summary:
-        "A fast, local-first Android tracker with home-screen widgets, AI voice logging and cloud backup.",
-      description:
-        "A production-ready, local-first Android app for tracking daily protein and calories — designed as a fast counter, not a complex meal logger.",
-      highlights: [
-        "Real-time Glance home-screen widgets",
-        "Multimodal AI voice and text logging via Cloudflare Workers",
-        "Google Drive cloud backups and Google Play monetization",
-      ],
-      stack: ["Kotlin", "Jetpack Compose", "Room", "MVVM", "Cloudflare Workers"],
-      links: { closedSource: true },
-      closedSource: true,
-      image: "/projects/simpletracker.png",
-      gallery: ["/projects/simpletracker.png"],
-      featured: true,
-      architecture:
-        "A local-first, low-latency mobile application optimized for single-tap macro and calorie logging. Implements Android Jetpack Architecture with offline-first Room database, reactive StateFlow updates, glanceable interactive home-screen widgets, and background sync to Cloudflare Workers.",
-      architectureSteps: [
-        {
-          step: "01",
-          title: "Quick Capture UI & Widget",
-          detail: "Glance-powered home screen widgets permit instant logging without launching the main application.",
-        },
-        {
-          step: "02",
-          title: "Multimodal Voice & Text Parsing",
-          detail: "Natural language inputs (e.g. 'had 2 boiled eggs and black coffee') are parsed by lightweight worker endpoints.",
-        },
-        {
-          step: "03",
-          title: "Local-First Room Storage",
-          detail: "SQLite/Room database guarantees instantaneous offline operation with zero network lag.",
-        },
-        {
-          step: "04",
-          title: "Cloud Sync & Backup",
-          detail: "Automated incremental backups to Google Drive and Cloudflare Workers with Play Store billing.",
-        },
-      ],
-      techStackDetails: [
-        {
-          tech: "Kotlin & Jetpack Compose",
-          role: "Modern declarative UI framework for high-frame-rate Android rendering and expressive components.",
-        },
-        {
-          tech: "Room Database",
-          role: "Robust local-first persistence layer with type-safe SQLite abstraction and reactive queries.",
-        },
-        {
-          tech: "Android Glance Widgets",
-          role: "Native AppWidget provider providing interactive glanceable home-screen controls.",
-        },
-        {
-          tech: "Cloudflare Workers",
-          role: "Serverless edge worker handling lightweight API verification and AI parsing.",
         },
       ],
     },
