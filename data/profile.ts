@@ -176,6 +176,7 @@ export const profile = {
       stack: ["Python", "Distributed Systems", "Docker", "AWS", "Redis"],
       links: {
         github: "https://github.com/takladuck/DistributedAITaskQueue",
+        live: "https://distributed-ai-task-queue.vercel.app",
       },
       image: "/projects/AI_task.png",
       gallery: ["/projects/AI_task.png"],
