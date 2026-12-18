@@ -239,7 +239,7 @@ export const profile = {
       stack: ["FastAPI", "React", "Gemini API", "AWS Lambda", "NLP"],
       links: {
         github: "https://github.com/takladuck/fake-news-detector",
-        live: "https://fake-news-detector-rho.vercel.app/",
+        live: "https://fake-news-detector-app.vercel.app/",
       },
       image: "/projects/fake_news.png",
       gallery: ["/projects/fake_news.png"],
